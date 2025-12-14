@@ -1,58 +1,62 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\",
+  "WorkspaceRootPath": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\quizdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:quizdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MainForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\image.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:image.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\project.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:project.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\QuizDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuizDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\mainform.cs||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:mainform.cs||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\image.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:image.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\DatabaseInitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DatabaseInitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|e:\\an 4\\c_sharp_project\\modernquizapp\\project\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
-      "RelativeMoniker": "D:0:0:{167854E8-7229-C63A-099E-C75E793CAF57}|project.csproj|solutionrelative:mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MainForm.cs||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -61,7 +65,7 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 313,
+          "DockedHeight": 324,
           "SelectedChildIndex": 5,
           "Children": [
             {
@@ -71,47 +75,36 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "image.jpg",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\image.jpg",
-              "RelativeDocumentMoniker": "image.jpg",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\image.jpg",
-              "RelativeToolTip": "image.jpg",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2025-11-06T10:33:39.542Z",
+              "Title": "project.csproj.user",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\project.csproj.user",
+              "RelativeDocumentMoniker": "project.csproj.user",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\project.csproj.user",
+              "RelativeToolTip": "project.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-11-06T15:37:45.209Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "project.csproj",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\project.csproj",
-              "RelativeDocumentMoniker": "project.csproj",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\project.csproj",
-              "RelativeToolTip": "project.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-10T10:29:57.614Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Models.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Models.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Models.cs",
               "RelativeDocumentMoniker": "Models.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Models.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Models.cs",
               "RelativeToolTip": "Models.cs",
-              "ViewState": "AgIAAKcAAAAAAAAAAAAUwIQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAUwIQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T10:31:53.766Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "QuizDbContext.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\QuizDbContext.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\QuizDbContext.cs",
               "RelativeDocumentMoniker": "QuizDbContext.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\QuizDbContext.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\QuizDbContext.cs",
               "RelativeToolTip": "QuizDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -120,50 +113,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
               "Title": "Service.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Service.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Service.cs",
               "RelativeDocumentMoniker": "Service.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Service.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Service.cs",
               "RelativeToolTip": "Service.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEABAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAEABAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T10:39:47.103Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DatabaseInitializer.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\DatabaseInitializer.cs",
-              "RelativeDocumentMoniker": "DatabaseInitializer.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\DatabaseInitializer.cs",
-              "RelativeToolTip": "DatabaseInitializer.cs",
-              "ViewState": "AgIAAIUAAAAAAAAAAAAkwEwAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T10:42:39.362Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "MainForm.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs",
               "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAADADAAAAAAAAAAAwwCgDAABKAAAAAAAAAA==",
+              "ViewState": "AgIAALEBAAAAAAAAAAAkwCgDAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T10:47:09.737Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Program.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Program.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -173,45 +153,35 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.cs [Design]",
-              "RelativeToolTip": "MainForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T10:59:53.839Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.cs",
-              "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAACQBAAAAAAAAAAAwwDIBAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T10:43:28.058Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "Program.resx",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Program.resx",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.resx",
               "RelativeDocumentMoniker": "Program.resx",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Program.resx",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.resx",
               "RelativeToolTip": "Program.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2025-10-10T10:48:22.802Z"
+              "WhenOpened": "2025-10-10T10:48:22.802Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
+              "Title": "project.csproj",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\project.csproj",
+              "RelativeDocumentMoniker": "project.csproj",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\project.csproj",
+              "RelativeToolTip": "project.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-10T10:29:57.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainForm.resx",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.resx",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.resx",
               "RelativeDocumentMoniker": "MainForm.resx",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\MainForm.resx",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.resx",
               "RelativeToolTip": "MainForm.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
               "WhenOpened": "2025-10-10T11:00:12.404Z",
@@ -220,18 +190,67 @@
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:59:53.839Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "DatabaseInitializer.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\DatabaseInitializer.cs",
+              "RelativeToolTip": "DatabaseInitializer.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAkwEwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:42:39.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "image.jpg",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\image.jpg",
+              "RelativeDocumentMoniker": "image.jpg",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\image.jpg",
+              "RelativeToolTip": "image.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-06T10:33:39.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAwwDIBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:43:28.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Program.cs [Design]",
-              "DocumentMoniker": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Program.cs",
+              "DocumentMoniker": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\AN 4\\c_sharp_project\\ModernQuizApp\\project\\Program.cs [Design]",
+              "ToolTip": "E:\\AN 4\\c-sharp-trivia-game\\QuizApp\\project\\Program.cs [Design]",
               "RelativeToolTip": "Program.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T10:48:00.167Z"
+              "WhenOpened": "2025-10-10T10:48:00.167Z",
+              "EditorCaption": " [Design]"
             }
           ]
         },
         {
-          "DockedHeight": 87,
+          "DockedHeight": 76,
           "SelectedChildIndex": -1,
           "Children": [
             {
